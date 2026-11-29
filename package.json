@@ -1,0 +1,22 @@
+{
+  "name": "xmultistep_form",
+  "version": "1.0.0",
+  "description": "Responsive multi-step subscription form built with HTML, CSS and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8081",
+    "test": "echo \"No local unit test suite configured. Use the provided assessment script after deployment.\""
+  },
+  "keywords": [
+    "multi-step-form",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^13.3.1",
+    "dotenv": "^16.3.1"
+  }
+}
